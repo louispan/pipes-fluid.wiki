@@ -1,4 +1,15 @@
-# Signals
+# Elm Signals
+
+* Deprecated in Jan 2016 https://github.com/evancz/elm-architecture-tutorial/tree/de5682a5a8e4459aed4637533adb25e462f8a2ae
+
+* But I still think it is useful
+
+* Another useful reference: FRP inspired “Controlling Time and Space: understanding the many formulations of FRP" by Evan Czaplicki) https://www.youtube.com/watch?v=Agu6jipKfYw
+ 
+## Main ideas
+
+    Signal a -- a effectful flow of values
+    Address a -- an inbox that can be sent values
 
 Elm `Signal a` corresponds to
 
